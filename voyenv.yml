@@ -1,5 +1,7 @@
 name: voyager
 
+voyenv_version: 0.6.0 # voyenv that builds the packages (needs --platform, 0.6.0+)
+
 voyager_version: v2.0.0
 
 voyager_asset: dx-voyager.zip # engine file in that release (voyenv after 0.4.3)
