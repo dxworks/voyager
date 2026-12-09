@@ -28,7 +28,7 @@ instruments:
     tag: v0.6.1-voyager
     asset: depminer-voyager.zip
   - name: dxworks/codeframe
-    tag: v0.9.0-voyager
+    tag: v0.9.1-voyager
     asset: codeframe-voyager.zip
   - name: dxworks/voyager-summarizer # V2 only; combines the tools' summaries, runs last
     tag: v1.1.0-voyager
